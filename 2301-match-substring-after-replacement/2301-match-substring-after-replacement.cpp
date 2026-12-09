@@ -1,6 +1,6 @@
 class Solution {
 private:
-    bool check(string& s, string& sub, int start, map<char, vector<char>>& mp) {
+    bool check(string& s, string& sub, int start, unordered_map<char, vector<char>>& mp) {
         for (int i = 0; i < sub.size(); i++) {
             if (sub[i] == s[start + i]) {
                 continue;
@@ -23,7 +23,7 @@ private:
 
 public:
     bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {
-        map<char, vector<char>> mp;
+        unordered_map<char, vector<char>> mp;
         for (auto& mapping : mappings) {
             mp[mapping[0]].push_back(mapping[1]);
         }
