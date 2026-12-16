@@ -472,6 +472,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3719-longest-balanced-subarray-i](https://github.com/Arnav-Kadu/LC/tree/master/3719-longest-balanced-subarray-i) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Arnav-Kadu/LC/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3733-length-of-longest-v-shaped-diagonal-segment](https://github.com/Arnav-Kadu/LC/tree/master/3733-length-of-longest-v-shaped-diagonal-segment) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Arnav-Kadu/LC/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3743-reschedule-meetings-for-maximum-free-time-i](https://github.com/Arnav-Kadu/LC/tree/master/3743-reschedule-meetings-for-maximum-free-time-i) |
 | [3747-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/Arnav-Kadu/LC/tree/master/3747-maximum-difference-between-adjacent-elements-in-a-circular-array) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/Arnav-Kadu/LC/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
@@ -1042,6 +1043,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3675-maximize-sum-of-weights-after-edge-removals](https://github.com/Arnav-Kadu/LC/tree/master/3675-maximize-sum-of-weights-after-edge-removals) |
 | [3699-number-of-zigzag-arrays-i](https://github.com/Arnav-Kadu/LC/tree/master/3699-number-of-zigzag-arrays-i) |
 | [3733-length-of-longest-v-shaped-diagonal-segment](https://github.com/Arnav-Kadu/LC/tree/master/3733-length-of-longest-v-shaped-diagonal-segment) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Arnav-Kadu/LC/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/Arnav-Kadu/LC/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Arnav-Kadu/LC/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Binary Search
